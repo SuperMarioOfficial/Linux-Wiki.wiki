@@ -1,0 +1,1 @@
+`sudo rm -r /var/cache/apt/archives/`
