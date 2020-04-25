@@ -1,5 +1,5 @@
-``` cp -f /etc/apt/sources.list{,.bkup}```
-```sudo nano /etc/apt/sources.list```
+- ``` cp -f /etc/apt/sources.list{,.bkup}```
+- ```sudo nano /etc/apt/sources.list```
 
 
 
