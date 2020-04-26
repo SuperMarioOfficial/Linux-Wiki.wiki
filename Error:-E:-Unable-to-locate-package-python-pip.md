@@ -1,0 +1,5 @@
+- ```cat /etc/*-release```
+- goto ```https://packages.ubuntu.com/```
+- Not found 
+- Answer: 
+  - > Apr 12, 2020 - Closed 11 days ago. Since Python 2 is going to be removed in Ubuntu 20.04 Focal Fossa and the python-pip package is no longer available:
