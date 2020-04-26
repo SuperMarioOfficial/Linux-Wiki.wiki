@@ -1,4 +1,10 @@
 - ```cat /etc/*-release```
+  - > DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=20.04
+DISTRIB_CODENAME=focal
+DISTRIB_DESCRIPTION="Ubuntu 20.04 LTS"
+NAME="Ubuntu"
+VERSION="20.04 LTS (Focal Fossa)"
 - goto ```https://packages.ubuntu.com/```
 - Not found 
 - Answer: 
